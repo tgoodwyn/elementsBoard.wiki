@@ -73,9 +73,6 @@ Damaging interactions:
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
-_planing your game_
-
 ##### making the board
 * very first step is making the board - use code from conway's game of life
 * use a texture first (later make the board programmatically) and then designate the x and y coordinates of the centers of each cell.  
@@ -92,13 +89,26 @@ _planing your game_
 * user may only add to bottom left cell of board
 * when user drags element in cell to adjacent cell, cell becomes supported element
 
+#### Week 1
+_planing your game_
+
+##### day 4
+* 2 hours - study conway's game of life
+* 4 hours - implement grid
+* 2 hours - implement user ability to add element to bottom left corner of grid 
+
+##### day 5
+* 3 hours - drag controls so that when element is moved to a new cell it becomes new element
+* 3 hours - logic of detecting element status of adjacent cell
+* 30 min - implement "damage all elements" button using logic
+* 2 hours - randomly generate obstacles on starting grid
+ 
 
 
 #### Week 2
 _finishing a playable build_
 * playtest version 1 
-* add a second set of consequences for elemental combinations
-* challenge mode by end of week
+
 
 #### Week 3
 * [goals for the week]
