@@ -21,15 +21,30 @@ Welcome to the elementsBoard wiki!
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
 
-The goal of the game is to beat an AI opponent by making your board of elements superior to theirs. The player chooses starting locations in their board for each of five elements, and the AI opponent's starting locations are selected randomly.  Each player's board evolves from its starting position based on a set of rules.  The player wins when their board's dominant element is superior to the opponent's dominant element.  
+The goal of the game is to put a chosen element into its correct place on the board.  the player will pick a starting element and will have to navigate to the place by a series of transformations. map will be randomly populated with "obstacle elements".
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+
+player starts in bottom left corner of the board and can move to adjacent squares (adjacent = shares an edge, corner connections do not count). when an element is moved to an adjacent square, it becomes the element that it supports - the element in the square it moved from will remain the same.  there will be a "damage all elements" button that will remove from the board any element which is adjacent to the element that damages it. 
+
+Supporting interactions:
+* wood & fire = Fire + 1
+* fire & earth = earth + 1
+* earth & metal = metal + 1
+* metal & water = water + 1
+* water & wood = wood + 1
+
+Damaging interactions:
+* wood & earth = earth - 1
+* fire & metal = metal - 1
+* earth & water = water - 1
+* metal & wood = wood - 1
+* water & fire = fire - 1
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+* each time the user restarts the game, a new board will be generated
+* board will be same size each time, but have a different set of beginning obstacles
 
 [Back to top ^](#)
 
@@ -38,16 +53,18 @@ The goal of the game is to beat an AI opponent by making your board of elements 
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* gameScene
 
 #### Controls/Input
-[describe the control scheme used in the game]
+* dragging to move element from one cell to another
+* remove button to damage all elements
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * grid
+  * elements
 * SKS
-  * [list SKS files you will need to create]
+  * gamescene
 
 [Back to top ^](#)
 
@@ -60,28 +77,49 @@ The goal of the game is to beat an AI opponent by making your board of elements 
 _planing your game_
 
 ##### making the board
+* very first step is making the board - use code from conway's game of life
+* use a texture first (later make the board programmatically) and then designate the x and y coordinates of the centers of each cell.  
+*these centers, numbered 1-n (n being total number of cells) starting from bottom left and moving right in a snake formation, are the n locations where user can move elements
+* its important that each cell get its own variable, and that somehow each cell is related positionally to one another
+
+
+##### adding user input - placing elements onto board
 * need a board and user ability to add elements to the board
 * first make a 3x3 grid and add the ability for the user to add elements to the grid
 * when user adds an element to an empty cell, that cell is now filled with that element
-* when user adds an element to a filled cill, that cell changes its fill to whatever element is added
-* user drags elements from the top of the screen to a board position
+
+###### setting up core gameplay
+* user may only add to bottom left cell of board
+* when user drags element in cell to adjacent cell, cell becomes supported element
+
+
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* playtest version 1 
+* add a second set of consequences for elemental combinations
+* challenge mode by end of week
 
 #### Week 3
 * [goals for the week]
+* focus on art this week 
+* add textures for each of the elementals 
+* find graphical representations for each elements
+* implement textures - put pictures of elements on top of circles of corresponding colors
+* user testing
 
 #### Week 4
+_starting the polish_
 * [goals for the week, should be finishing all core gameplay]
+* changes based on user testing
+* more user testing
+* apple developer account
+* submit to app store
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
 
-#### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* read initial feedback on app store
+* plan marketing strategy/pitch/elevator speech
 
 [Back to top ^](#)
