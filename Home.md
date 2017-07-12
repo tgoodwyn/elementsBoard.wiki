@@ -88,20 +88,33 @@ Damaging interactions:
 ###### setting up core gameplay
 * user may only add to bottom left cell of board
 * when user drags element in cell to adjacent cell, cell becomes supported element
+* game is complete when element in top right cell matches starting element
+
+##### challenge mechanics
+* randomly generated elements on starting grid that complicate user's decisions
 
 #### Week 1
 _planing your game_
 
-##### day 4
+##### days 1 & 2
+* build first version of game (see original design doc)
+
+##### day 3
+* 2 hours - finish first version (complete)
+* 4 hours - brainstorm second version (complete)
 * 2 hours - study conway's game of life
-* 4 hours - implement grid
+
+##### day 4
+* 1 hours - implement 3 x 3 grid, code connections
+* 2 hours - code array of individual cells
 * 2 hours - implement user ability to add element to bottom left corner of grid 
+* 3 hours - implement drag controls so that when element is moved to a new cell it becomes new element
 
 ##### day 5
-* 3 hours - drag controls so that when element is moved to a new cell it becomes new element
+* 1.5 hours - brainstorm possibility of AI "opponent" - compare to just having randomly generated obstacles
 * 3 hours - logic of detecting element status of adjacent cell
 * 30 min - implement "damage all elements" button using logic
-* 2 hours - randomly generate obstacles on starting grid
+* 3 hours - randomly generate obstacles on starting grid OR implement AI opponent
  
 
 
