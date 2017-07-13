@@ -106,9 +106,11 @@ _planing your game_
 
 ##### day 4
 * 1 hours - implement 3 x 3 grid, code connections
-* 2 hours - code array of individual cells
-* 2 hours - implement user ability to add element to bottom left corner of grid 
+* 3 hours - study conway's game of life
+* 1 hours - edit design document: come up with specific time estimates for weeks 2 & 3
 * 3 hours - implement drag controls so that when element is moved to a new cell it becomes new element
+* by end of day - have a version of conway's game of life with squares and colors
+* 
 
 ##### day 5
 * 1.5 hours - brainstorm possibility of AI "opponent" - compare to just having randomly generated obstacles
@@ -119,8 +121,26 @@ _planing your game_
 
 
 #### Week 2
-_finishing a playable build_
-* playtest version 1 
+##### Monday
+* 1 hour -
+* 2 hour
+
+
+##### Tuesday
+* 1 hour
+* 2 hour
+
+##### Wednesday
+* 1 hour
+* 2 hour
+
+##### Thursday
+* 1 hour
+* 2 hour
+
+##### Friday
+* 1 hour
+* 2 hour
 
 
 #### Week 3
