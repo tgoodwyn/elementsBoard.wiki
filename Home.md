@@ -102,29 +102,31 @@ _planing your game_
 ##### day 3
 * 2 hours - finish first version (complete)
 * 4 hours - brainstorm second version (complete)
-* 2 hours - study conway's game of life
+* 2 hours - study conway's game of life (complete)
+
 
 ##### day 4
-* 1 hours - implement 3 x 3 grid, code connections
-* 3 hours - study conway's game of life
-* 1 hours - edit design document: come up with specific time estimates for weeks 2 & 3
-* 3 hours - implement drag controls so that when element is moved to a new cell it becomes new element
-* by end of day - have a version of conway's game of life with squares and colors
-* 
+* 1 hours - implement 3 x 3 grid, code connections (complete)
+* 3 hours - study conway's game of life (complete)
+* 1 hours -  buid a step sequence simulator (complete)
+* 1 hours - edit design document & update time estimates for week 1
+* 1 hour - learn how to loop through a grid and detect status of neighbors
+
 
 ##### day 5
-* 1.5 hours - brainstorm possibility of AI "opponent" - compare to just having randomly generated obstacles
-* 3 hours - logic of detecting element status of adjacent cell
-* 30 min - implement "damage all elements" button using logic
-* 3 hours - randomly generate obstacles on starting grid OR implement AI opponent
- 
+* 3 hours - implement ability for a square that is showing to detect whether the squares next to it are showing or hidden
+* 3 hours - implement a perpetually running simulator
+* 1 hour - revisit design document
+* by end of day - have a version of conway's game of life with squares and colors
 
 
 #### Week 2
 ##### Monday
-* 1 hour -
-* 2 hour
 
+* 1.5 hours - brainstorm possibility of AI "opponent" - compare to just having randomly generated obstacles
+* 3 hours - logic of detecting element status of adjacent cell
+* 30 min - implement "damage all elements" button using logic
+* 3 hours - randomly generate obstacles on starting grid OR implement AI opponent
 
 ##### Tuesday
 * 1 hour
