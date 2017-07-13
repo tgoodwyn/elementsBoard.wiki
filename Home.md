@@ -114,23 +114,39 @@ _planing your game_
 
 
 ##### day 5
+3 hours
+create a 7 x 7 grid 
+2 hours
+basic neighborcell function
+2 hours
+advance turn function - can use step sequence button from conway's:
+changes board based on current cells that are filled - if a cell is filled,
+then its "neighboring cells" also become filled - just use same color for this step
+
+by end of day: be able to click on a square in a 7 x 7 grid, fill that square with red, hit a "advance turn button" and have the squares surrounding the filled cell become filled, hit the "advance turn" button again, and have the cells adjacent to all filled cells now become filled.
+
+
+
+#### Week 2
+
+by end of day 1: 
+have cells that are already filled and next two 2 or more filled cells become unfilled
+
+by end of day 2:
+have cells next to a filled cell become a different color from the color of the filled cell.
+
+##### Monday
 * 3 hours - implement ability for a square that is showing to detect whether the squares next to it are showing or hidden
 * 3 hours - implement a perpetually running simulator
 * 1 hour - revisit design document
 * by end of day - have a version of conway's game of life with squares and colors
 
 
-#### Week 2
-##### Monday
-
+##### Tuesday
 * 1.5 hours - brainstorm possibility of AI "opponent" - compare to just having randomly generated obstacles
 * 3 hours - logic of detecting element status of adjacent cell
 * 30 min - implement "damage all elements" button using logic
 * 3 hours - randomly generate obstacles on starting grid OR implement AI opponent
-
-##### Tuesday
-* 1 hour
-* 2 hour
 
 ##### Wednesday
 * 1 hour
